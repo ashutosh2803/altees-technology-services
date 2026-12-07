@@ -1,12 +1,12 @@
-# Altis Technology Services
+# Altees Technology Services
 
 ## Screenshot
 
-![Altis Technology Services landing page](./src/assets/landing-page-screenshot.png)
+![Altees Technology Services landing page](./src/assets/landing-page-screenshot.png)
 
 ## Description
 
-Marketing site for Altis Technology Services, an IT services and cyber security company in London, Ontario. Built with Vite, React, TypeScript, Tailwind CSS, and React Router.
+Marketing site for Altees Technology Services, an IT services and cyber security company in London, Ontario. Built with Vite, React, TypeScript, Tailwind CSS, and React Router.
 
 Pages include:
 

@@ -22,7 +22,7 @@ export function HomePage() {
 export const pageEntry: PageEntry = {
   path: "/",
   meta: {
-    title: "Welcome to Altis Technology Services",
+    title: "Welcome to Altees Technology Services",
     description:
       "IT services and cyber security in London, Ontario. We keep businesses across Canada and the USA protected, supported, and running without drama.",
     keywords: [
@@ -31,7 +31,7 @@ export const pageEntry: PageEntry = {
       "managed services",
       "cyber security",
       "london ontario",
-      "altis technology services",
+      "altees technology services",
     ],
     type: "page",
   },

@@ -38,10 +38,10 @@ export const CONSULTING_INTRO =
   "Every engagement is resourced with people who already understand your industry. Healthcare, finance, procurement, retail — we bring specialists who know the context, the constraints, and the complexity of your domain before the project begins.";
 
 export const DATA_ANALYTICS_INTRO =
-  "Altis's Data practice is built around one principle: data is the foundation that makes AI possible. We help enterprises move from raw, scattered data to governed, AI-ready infrastructure — and from that foundation to intelligent analytics and decision-making at scale.";
+  "Altees' Data practice is built around one principle: data is the foundation that makes AI possible. We help enterprises move from raw, scattered data to governed, AI-ready infrastructure — and from that foundation to intelligent analytics and decision-making at scale.";
 
 export const CLOUD_INTRO =
-  "Altis's Cloud practice helps enterprises move beyond lift-and-shift migration to true cloud-native operating models. From assessment and strategy to migration, modernization, AI landing zone build, and managed operations — we ensure your cloud infrastructure is secure, scalable, cost-optimized, and ready for the AI workloads of today and tomorrow.";
+  "Altees' Cloud practice helps enterprises move beyond lift-and-shift migration to true cloud-native operating models. From assessment and strategy to migration, modernization, AI landing zone build, and managed operations — we ensure your cloud infrastructure is secure, scalable, cost-optimized, and ready for the AI workloads of today and tomorrow.";
 
 export const DATA_ANALYTICS_PRINCIPLES: ServicePrinciple[] = [
   {

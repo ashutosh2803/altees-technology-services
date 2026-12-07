@@ -22,7 +22,7 @@ export function DataAnalyticsPage() {
 export const pageEntry: PageEntry = {
   path: "/data-analytics",
   meta: {
-    title: "Data & Analytics | Altis Technology Services",
+    title: "Data & Analytics | Altees Technology Services",
     description:
       "Build governed, AI-ready data foundations and turn them into intelligent analytics and decision-making at scale.",
     keywords: ["data", "analytics", "AI-ready data", "governance"],

@@ -37,11 +37,11 @@ export const NAV_ITEMS: NavItem[] = [
   {
     label: "Home",
     href: "/",
-    intro: "Learn about Altis and the people behind our work",
+    intro: "Learn about Altees and the people behind our work",
     children: [
       {
         label: "About Us",
-        description: "Learn about Altis Technology Services.",
+        description: "Learn about Altees Technology Services.",
         icon: Home,
         href: "/about",
       },
@@ -53,7 +53,7 @@ export const NAV_ITEMS: NavItem[] = [
       },
       {
         label: "Careers",
-        description: "Explore opportunities to work with Altis.",
+        description: "Explore opportunities to work with Altees.",
         icon: Briefcase,
         href: "/about",
       },

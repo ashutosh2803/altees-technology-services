@@ -1,4 +1,4 @@
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Clock, ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import { Link } from "react-router-dom";
 import {
   FOOTER_COMPANY_LINKS,
@@ -80,6 +80,17 @@ export function Footer() {
                 className="break-all transition-colors hover:text-[var(--ink-1)]"
               >
                 {SITE.email}
+              </a>
+            </li>
+            <li className="group flex gap-3">
+              <ContactIcon icon={ExternalLink} />
+              <a
+                href={SITE.linkedinUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition-colors hover:text-[var(--ink-1)]"
+              >
+                LinkedIn
               </a>
             </li>
           </ul>

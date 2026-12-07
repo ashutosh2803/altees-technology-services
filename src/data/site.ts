@@ -1,8 +1,10 @@
 export const SITE = {
-  name: "Altis Technology Services",
-  phone: "1-877-275-9636",
-  phoneHref: "tel:+18772759636",
-  email: "info@risheetechnology.com",
+  name: "Altees Technology Services",
+  phone: "888 675 1112",
+  phoneHref: "tel:+18886751112",
+  email: "alteestech@outlook.com",
+  linkedinUrl:
+    "https://www.linkedin.com/in/altees-technology-services-493156450",
   address: {
     line1: "109–4026 Meadowbrook Drive",
     line2: "London, ON N6L 1C9",

@@ -19,7 +19,7 @@ export function ConsultingPage() {
 export const pageEntry: PageEntry = {
   path: "/consulting",
   meta: {
-    title: "Consulting | Altis Technology Services",
+    title: "Consulting | Altees Technology Services",
     description:
       "Industry-specialist consulting with agile delivery, global reach, reusable foundations, and quality built into every engagement.",
     keywords: ["consulting", "industry specialists", "delivery", "quality"],

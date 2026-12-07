@@ -19,7 +19,7 @@ export function CloudPage() {
 export const pageEntry: PageEntry = {
   path: "/cloud",
   meta: {
-    title: "Cloud | Altis Technology Services",
+    title: "Cloud | Altees Technology Services",
     description:
       "Move beyond lift-and-shift migration to secure, scalable, cost-optimized cloud operations and AI-ready infrastructure.",
     keywords: ["cloud", "cloud-native", "migration", "modernization", "AI"],

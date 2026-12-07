@@ -8,11 +8,14 @@ export interface WhyChooseItem {
   icon: LucideIcon;
 }
 
-export const ABOUT_PARAGRAPHS = [
-  "Welcome to Altis Technology Services, your trusted partner in managing and safeguarding your digital assets from the ever-evolving landscape of cyber threats. As a leading IT services company based in London, Ontario, we specialize in providing cutting-edge cyber security solutions to organizations of all sizes and industries.",
-  "With a team of highly skilled experts and state-of-the-art technologies, and serving clients across many various industries, we strive to protect your business from potential data breaches, cyber attacks, and malicious intrusions, allowing you to focus on what matters most — your core operations and growth.",
-  "At Altis Technology Services, we are committed to ensuring the confidentiality, integrity, and availability of your critical information, ensuring you have the peace of mind that your digital environment remains resilient and secure.",
-] as const;
+export const CEO_MESSAGE =
+  "Welcome to Altees Technology Services. We started with a clear goal: to turn business challenges into technology transformation and digitalization solutions without unnecessary complexity. Every day, our team works to deliver AI-based solutions across digitalization, security, cloud migration, and transformation, backed by accountability and long-term partnership. Thank you for trusting us with your goals — we are excited to build what comes next together.";
+
+export const CEO_BIO =
+  "ORSU Lingaiah is the Chief Executive Officer of Altees Technology Services, leading company strategy, growth, and execution. With 20+ years of experience across Banking, Healthcare, Telecom, and E-commerce, he focuses on turning complex challenges into scalable solutions for clients. Prior to Altees Technology Services, ORSU Lingaiah held leadership roles at United Bank of Switzerland, Franklin Templeton, and Capgemini Technology Services, building high-performing teams centered on reliability, innovation, and measurable outcomes.";
+
+export const DIRECTOR_BIO =
+  "DSVLN Murthy is the Director of Technology and Solutions at Altees Technology Services, leading technology strategy, execution, and delivery. With 18+ years of experience across delivery and practice, he focuses on engineering and delivery of complex, scalable solutions for clients. Prior to Altees Technology Services, DSVLN Murthy held leadership roles at State Government of Telangana (TGIIC), building a high-performing industrial infrastructure innovation hub for good governance and technology support.";
 
 export const WHY_CHOOSE_ITEMS: WhyChooseItem[] = [
   {
@@ -46,4 +49,4 @@ export const WHY_CHOOSE_ITEMS: WhyChooseItem[] = [
 ];
 
 export const ABOUT_CTA_DESCRIPTION =
-  "Altis Technology Services enables your organization to gain a competitive advantage by focusing on your business goals instead of being in the mire of cyber security and IT environment management. Contact Altis Technology Services today to discover how we deliver the best solutions.";
+  "Altees Technology Services enables your organization to gain a competitive advantage by focusing on your business goals instead of being in the mire of cyber security and IT environment management. Contact Altees Technology Services today to discover how we deliver the best solutions.";

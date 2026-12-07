@@ -23,7 +23,7 @@ export function AboutPage() {
 export const pageEntry: PageEntry = {
   path: "/about",
   meta: {
-    title: "About Altis Technology Services",
+    title: "About Altees Technology Services",
     description:
       "Your IT Security & Support Systems Experts. Trusted partner for cyber security solutions across Canada and the USA.",
     keywords: [
