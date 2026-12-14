@@ -36,8 +36,7 @@ export function Footer() {
             </span>
           </Link>
           <p className="mt-6 max-w-xs text-[length:var(--fs-base)] leading-[var(--lh-body)] text-[var(--ink-2)]">
-            IT security and support systems for businesses across Canada and the
-            USA.
+            IT security and support systems for businesses across India.
           </p>
           <Button href="/contact" variant="outline" className="mt-7 w-fit">
             Book a Consultation
@@ -126,17 +125,6 @@ export function Footer() {
         <div className="ac-container flex flex-col items-center justify-between gap-3 py-6 text-center text-xs text-[var(--ink-3)] sm:flex-row sm:text-left">
           <span>
             © {year} {SITE.name}. All rights reserved.
-          </span>
-          <span>
-            Built by{" "}
-            <a
-              href="https://cecile.co"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-medium text-[var(--ink-2)] transition-colors hover:text-[var(--ink-1)]"
-            >
-              Cecile
-            </a>
           </span>
         </div>
       </div>

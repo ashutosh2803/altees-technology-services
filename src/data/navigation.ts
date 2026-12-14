@@ -6,7 +6,6 @@ import {
   CloudCog,
   Database,
   Eye,
-  FileBarChart,
   FileSearch,
   Headphones,
   Home,
@@ -60,7 +59,7 @@ export const NAV_ITEMS: NavItem[] = [
     ],
   },
   {
-    label: "AI Innovation and SecOps",
+    label: "CyberSec-DATA-AI HUB",
     href: "/cyber-security",
     intro: "Practical AI innovation supported by security operations",
     children: [
@@ -119,10 +118,17 @@ export const NAV_ITEMS: NavItem[] = [
         icon: Eye,
         href: "/cyber-security",
       },
+      {
+        label: "AI-Ready Data Foundations",
+        description:
+          "Move from raw, scattered data to governed data infrastructure.",
+        icon: Database,
+        href: "/data-analytics",
+      },
     ],
   },
   {
-    label: "Consulting",
+    label: "Consulting AND Staffing",
     href: "/consulting",
     intro:
       "Domain specialists, agile delivery, and quality built into the work",
@@ -234,28 +240,6 @@ export const NAV_ITEMS: NavItem[] = [
       },
     ],
   },
-  {
-    label: "Data & Analytics",
-    href: "/data-analytics",
-    intro:
-      "Build governed, AI-ready data foundations for intelligent analytics and decisions",
-    children: [
-      {
-        label: "AI-Ready Data Foundations",
-        description:
-          "Move from raw, scattered data to governed data infrastructure.",
-        icon: Database,
-        href: "/data-analytics",
-      },
-      {
-        label: "Analytics & Decision-Making",
-        description:
-          "Build intelligent analytics and support decisions at scale.",
-        icon: FileBarChart,
-        href: "/data-analytics",
-      },
-    ],
-  },
 ];
 
 export const FOOTER_COMPANY_LINKS = [
@@ -265,9 +249,8 @@ export const FOOTER_COMPANY_LINKS = [
 ];
 
 export const FOOTER_SERVICE_LINKS = [
-  { label: "AI Innovation and SecOps", href: "/cyber-security" },
+  { label: "CyberSec-DATA-AI HUB", href: "/cyber-security" },
   { label: "Consulting", href: "/consulting" },
   { label: "Cloud", href: "/cloud" },
   { label: "Managed Services", href: "/it-managed-services" },
-  { label: "Data & Analytics", href: "/data-analytics" },
 ];

@@ -2,7 +2,7 @@ import { CtaSection } from "../components/sections/CtaSection";
 import { Hero } from "../components/sections/Hero";
 import { Methodology } from "../components/sections/Methodology";
 import { Partners } from "../components/sections/Partners";
-import { Reviews } from "../components/sections/Reviews";
+// import { Reviews } from "../components/sections/Reviews";
 import { ServicesOverview } from "../components/sections/ServicesOverview";
 import type { PageEntry } from "../types/page";
 
@@ -13,7 +13,7 @@ export function HomePage() {
       <ServicesOverview />
       <Methodology />
       <Partners />
-      <Reviews />
+      {/* <Reviews /> */}
       <CtaSection />
     </div>
   );
@@ -24,13 +24,14 @@ export const pageEntry: PageEntry = {
   meta: {
     title: "Welcome to Altees Technology Services",
     description:
-      "IT services and cyber security in London, Ontario. We keep businesses across Canada and the USA protected, supported, and running without drama.",
+      "IT services and cyber security in Madhapur, Hyderabad, Telangana. We keep businesses protected, supported, and running without drama.",
     keywords: [
       "home",
       "it security",
       "managed services",
       "cyber security",
-      "london ontario",
+      "madhapur",
+      "hyderabad",
       "altees technology services",
     ],
     type: "page",

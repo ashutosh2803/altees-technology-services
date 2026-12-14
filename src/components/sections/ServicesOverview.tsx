@@ -16,7 +16,7 @@ export function ServicesOverview() {
           <div className="md:col-span-7">
             <LabelMono>Services overview</LabelMono>
             <h2 className="mt-4 text-[length:var(--fs-h2)] font-semibold tracking-[var(--tr-h2)] text-[var(--ink-1)]">
-              {SITE.name} Services Overview
+              {SITE.name} Overview
             </h2>
           </div>
         </div>

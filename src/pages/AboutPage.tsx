@@ -25,14 +25,15 @@ export const pageEntry: PageEntry = {
   meta: {
     title: "About Altees Technology Services",
     description:
-      "Your IT Security & Support Systems Experts. Trusted partner for cyber security solutions across Canada and the USA.",
+      "Your IT Security & Support Systems Experts. Trusted partner for cyber security solutions in Madhapur, Hyderabad.",
     keywords: [
       "about",
       "company",
       "team",
       "it experts",
       "cyber security",
-      "london ontario",
+      "madhapur",
+      "hyderabad",
     ],
     type: "page",
   },

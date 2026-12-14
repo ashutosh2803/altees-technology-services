@@ -1,6 +1,7 @@
 import { useState } from "react";
-import { Link, NavLink } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { Mail, Menu, Phone, Search } from "lucide-react";
+import logo from "../../assets/altees_technology_services_logo.jpeg";
 import { useSearch } from "../../context/SearchContext";
 import { NAV_ITEMS } from "../../data/navigation";
 import { SITE } from "../../data/site";
@@ -11,11 +12,20 @@ import { NavDropdown } from "./NavDropdown";
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
+  const [activeCategory, setActiveCategory] = useState(
+    NAV_ITEMS[0]?.label ?? "",
+  );
   const { openSearch } = useSearch();
+
+  const openMenu = (category = activeCategory) => {
+    setActiveCategory(category);
+    setActiveDropdown(null);
+    setMobileOpen(true);
+  };
 
   return (
     <>
-      <header className="site-header sticky top-0 z-40 border-b border-[var(--line)] frost backdrop-blur-xl backdrop-saturate-150 transition-[background-color,border-color,backdrop-filter] duration-[var(--dur-3)]">
+      <header className="site-header sticky top-0 z-40 border-b border-[var(--line)] bg-[var(--surface-base)]/95 backdrop-blur-xl backdrop-saturate-150 transition-[background-color,border-color,backdrop-filter] duration-[var(--dur-3)]">
         <div className="hidden overflow-hidden sm:block max-h-[var(--header-utility-h)] opacity-100">
           <div className="ac-container flex h-[calc(var(--header-utility-h)-1px)] items-center justify-end gap-6 border-b border-[var(--line-soft)]">
             <a
@@ -40,19 +50,31 @@ export function Header() {
         </div>
 
         <div className="ac-container flex h-[var(--header-h)] items-center justify-between gap-6">
+          <button
+            type="button"
+            aria-label="Open menu"
+            aria-expanded={mobileOpen}
+            onClick={() => openMenu()}
+            className="flex size-10 shrink-0 items-center justify-center rounded-[var(--r-xs)] border border-[var(--accent-line)] bg-[var(--accent-dim)] text-[var(--accent-fill)] transition-[background-color,color,transform] duration-[var(--dur-2)] hover:bg-[var(--accent)] hover:text-[var(--ink-on-accent)] active:scale-95"
+          >
+            <Menu className="size-5" aria-hidden />
+          </button>
+
           <Link
-            className="shrink-0 max-w-[11.5rem] sm:max-w-[16rem]"
+            className="flex shrink-0 items-center"
             aria-label={`${SITE.name} — home`}
             to="/"
           >
-            <span className="block text-[length:var(--fs-sm)] leading-snug font-semibold tracking-tight text-[var(--ink-1)] sm:text-[length:var(--fs-base)]">
-              {SITE.name}
-            </span>
+            <img
+              src={logo}
+              alt=""
+              className="h-10 w-auto max-w-[11.5rem] object-contain sm:h-12 sm:max-w-[16rem]"
+            />
           </Link>
 
           <nav
             aria-label="Primary"
-            className="hidden lg:flex items-center gap-8"
+            className="hidden items-center gap-8 lg:flex"
           >
             {NAV_ITEMS.map((item) =>
               item.children ? (
@@ -65,12 +87,12 @@ export function Header() {
                 />
               ) : (
                 <div key={item.label} className="flex h-full items-center">
-                  <NavLink
+                  <Link
                     to={item.href}
                     className="flex items-center gap-1 py-8 font-[family-name:var(--font-jetbrains)] text-[length:var(--fs-label)] font-medium uppercase tracking-[var(--tr-label)] text-[var(--accent-fill)] transition-colors duration-[var(--dur-1)] hover:text-[var(--accent-hi)]"
                   >
                     {item.label}
-                  </NavLink>
+                  </Link>
                 </div>
               ),
             )}
@@ -88,22 +110,15 @@ export function Header() {
             <Button href="/contact" size="sm" className="hidden sm:inline-flex">
               Contact Us
             </Button>
-            <div className="lg:hidden">
-              <button
-                type="button"
-                aria-label="Open menu"
-                aria-expanded={mobileOpen}
-                onClick={() => setMobileOpen(true)}
-                className="-mr-2 p-2 text-[var(--ink-1)] transition-colors hover:text-[var(--accent-hi)]"
-              >
-                <Menu className="size-6" aria-hidden />
-              </button>
-            </div>
           </div>
         </div>
       </header>
-
-      <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
+      <MobileMenu
+        open={mobileOpen}
+        onClose={() => setMobileOpen(false)}
+        activeCategory={activeCategory}
+        onCategoryChange={setActiveCategory}
+      />
     </>
   );
 }

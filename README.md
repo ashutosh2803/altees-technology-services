@@ -6,7 +6,7 @@
 
 ## Description
 
-Marketing site for Altees Technology Services, an IT services and cyber security company in London, Ontario. Built with Vite, React, TypeScript, Tailwind CSS, and React Router.
+Marketing site for Altees Technology Services, an IT services and cyber security company in Madhapur, Hyderabad, Telangana. Built with Vite, React, TypeScript, Tailwind CSS, and React Router.
 
 Pages include:
 

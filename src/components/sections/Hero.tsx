@@ -1,18 +1,17 @@
 import { Play } from "lucide-react";
 import type { CSSProperties } from "react";
-import heroImage from "../../assets/hero.png";
 import { SITE } from "../../data/site";
 import { Button } from "../ui/Button";
 import { LabelMono } from "../ui/LabelMono";
 
 const HIGHLIGHTS = [
-  "Businesses of all sizes across Canada and the USA",
+  "Businesses of all sizes across India",
   "Enquiries answered within 24 hours on business days",
 ];
 
 export function Hero() {
   return (
-    <section className="hero-section relative -mt-[var(--header-h)] overflow-hidden border-b border-[var(--line-soft)] sm:-mt-[calc(var(--header-h)+var(--header-utility-h))]">
+    <section className="hero-section relative -mt-[var(--header-h)] overflow-hidden border-b border-[var(--line-soft)] bg-[var(--surface-base)] sm:-mt-[calc(var(--header-h)+var(--header-utility-h))]">
       <div aria-hidden className="absolute inset-0 overflow-hidden">
         <svg className="absolute inset-0 h-full w-full opacity-40">
           <defs>
@@ -31,38 +30,6 @@ export function Hero() {
       </div>
 
       <div
-        className="ac-enter pointer-events-none absolute inset-y-0 right-0 w-full lg:w-[62vw]"
-        style={{ "--i": 2 } as CSSProperties}
-      >
-        <div className="relative h-full w-full">
-          <div
-            aria-hidden
-            className="pointer-events-none absolute -inset-x-24 -inset-y-16 bg-[radial-gradient(45%_55%_at_60%_50%,rgba(110,168,220,0.22),rgba(253,95,7,0.1)_55%,transparent_78%)] blur-2xl"
-          />
-          <div
-            className="relative h-full min-h-[22rem] w-full overflow-hidden sm:min-h-[28rem] lg:absolute lg:inset-y-0 lg:min-h-0"
-            style={{
-              maskImage: "var(--hero-mask)",
-              WebkitMaskImage: "var(--hero-mask)",
-            }}
-          >
-            <img
-              alt="Secure cloud connecting protected infrastructure nodes across a network"
-              src={heroImage}
-              onError={(event) => {
-                event.currentTarget.src = SITE.heroImage;
-              }}
-              className="absolute inset-0 h-full w-full object-cover object-center lg:object-left"
-            />
-            <div
-              aria-hidden
-              className="absolute inset-0 bg-[var(--surface-base)]/82 lg:hidden"
-            />
-          </div>
-        </div>
-      </div>
-
-      <div
         aria-hidden
         className="pointer-events-none absolute inset-x-0 top-0 z-[1] h-[calc(var(--header-h)+4rem)] bg-gradient-to-b from-[var(--surface-base)] via-[color-mix(in_srgb,var(--surface-base)_78%,transparent)] to-transparent sm:h-[calc(var(--header-h)+var(--header-utility-h)+4rem)]"
       />
@@ -71,7 +38,7 @@ export function Hero() {
         <div className="relative z-10 max-w-[52rem] lg:col-span-6">
           <div className="ac-enter" style={{ "--i": 0 } as CSSProperties}>
             <LabelMono>
-              IT Security &amp; Support Services · London, Ontario
+              IT Security &amp; Support Services · Madhapur, Hyderabad
             </LabelMono>
           </div>
 
@@ -81,15 +48,14 @@ export function Hero() {
               style={{ fontVariationSettings: "'wdth' var(--wdth-display)" }}
             >
               Welcome to {SITE.name}
-              <span aria-hidden className="ac-cursor" />
             </h1>
           </div>
 
           <div className="ac-enter" style={{ "--i": 2 } as CSSProperties}>
             <p className="measure mt-6 text-[length:var(--fs-lg)] leading-[var(--lh-body)] text-[var(--ink-2)]">
               {SITE.name} is an IT services and cyber security company in
-              London, Ontario. We keep businesses across Canada and the USA
-              protected, supported, and running without drama.
+              Madhapur, Hyderabad. We keep businesses protected, supported,
+              and running without drama.
             </p>
           </div>
 
